@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="本機優先香港強積金跨受託人投資組合管理及量化決策引擎 — 支援 AIA、HSBC、中銀保誠、宏利及永明透視分析" />
+  <title>香港強積金跨受託人量化管理系統 | HK MPF Quant Manager</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Persistent Top Bar: Branding, Real-Time HKT Clock, 16:00 Cut-off Countdown, Portability Actions -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-block">
+          <img src="./icons/icon.svg" alt="MPF Quant Logo" class="brand-logo" width="36" height="36" />
+          <div>
+            <h1 class="brand-title">強積金跨受託人量化管理系統</h1>
+            <div class="brand-sub">HK MPF Portfolio Manager &amp; Quant Engine・100% 本機優先 PWA</div>
+          </div>
+        </div>
+
+        <div id="cutoffWidget" class="cutoff-widget cutoff-ok" aria-live="polite">
+          <div class="cutoff-clock-col">
+            <div class="cutoff-date" id="hktDateDisplay">—</div>
+            <div class="cutoff-time mono" id="hktTimeDisplay">--:--:-- HKT</div>
+          </div>
+          <div class="cutoff-divider"></div>
+          <div class="cutoff-countdown-col">
+            <div class="cutoff-status-row">
+              <span class="cutoff-badge" id="cutoffStatusBadge">載入中</span>
+              <span class="cutoff-headline" id="cutoffHeadline">計算香港 16:00 截數倒數...</span>
+            </div>
+            <div class="cutoff-timer-row">
+              <strong class="cutoff-timer mono" id="cutoffCountdownDisplay">--:--:--</strong>
+              <span class="cutoff-subtext" id="cutoffSubtext"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="btn btn-ghost btn-sm" id="btnToggleTheme" title="切換淺色／深色介面">🌓 主題</button>
+          <button class="btn btn-ghost btn-sm" id="btnExportJson" title="匯出本機持倉與設定為 JSON 備份">⬇ 匯出 JSON</button>
+          <button class="btn btn-ghost btn-sm" id="btnImportJson" title="從 JSON 備份檔還原跨裝置數據">⬆ 匯入 JSON</button>
+          <input type="file" id="importJsonFileInput" accept="application/json,.json" hidden />
+          <button class="btn btn-ghost btn-sm" id="btnResetDemo" title="還原預設 HK$650,000 示範組合">↺ 重置示範</button>
+        </div>
+      </div>
+
+      <!-- Primary 5-Tab Navigation -->
+      <nav class="tab-nav" role="tablist" aria-label="主要功能分頁">
+        <div class="tab-nav-inner">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="dashboard">
+            <span class="tab-idx">01</span> 總覽與透視
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="holdings">
+            <span class="tab-idx">02</span> 持倉管理
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="rebalance">
+            <span class="tab-idx">03</span> 月度檢討與再平衡
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="rapid">
+            <span class="tab-idx">04</span> 突發市況應變
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="scoring">
+            <span class="tab-idx">05</span> 跨受託人基金評分引擎
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Dynamic Workspace -->
+    <main id="appMain" class="main-container">
+      <div class="loading-box">正在載入強積金基金資料庫與量化模型...</div>
+    </main>
+
+    <!-- Footer with Strict Security & Disclaimer -->
+    <footer class="app-footer">
+      <div class="footer-inner">
+        <div>
+          <strong>🔒 100% 本機儲存 (Local-First PWA)</strong>・所有資料僅存於本裝置瀏覽器 <code>localStorage</code>，絕不收集、傳輸或儲存任何 eMPF 或受託人登入密碼。
+        </div>
+        <div class="muted small">
+          量化評分與模擬結果僅供個人退休資產研究及紀律檢討參考，並不構成任何受規管投資建議。過往表現並不代表將來回報。
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Reusable Modal Dialog -->
+  <div id="modalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modalTitle">視窗標題</h3>
+        <button class="modal-close" data-action="close-modal" aria-label="關閉視窗">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

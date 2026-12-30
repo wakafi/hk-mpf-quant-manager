@@ -1,0 +1,131 @@
+{
+  "dataSource": "Offline Calibrated Multi-Asset Simulation (11Y, HK-Aligned)",
+  "hkCutoffAlignment": "US ETF closes shifted +1 HK day to eliminate cross-timezone look-ahead bias",
+  "mpfaConservativeFeeFloor": true,
+  "primaryStrategies": [
+    {
+      "name": "200-Day MA Trend Following (1D Gap)",
+      "gapDays": 1,
+      "totalInvestedHkd": 845000.0,
+      "finalNetValueHkd": 1494137.44,
+      "netProfitHkd": 649137.44,
+      "netProfitPct": 76.82,
+      "totalFeesPaidHkd": 67977.57,
+      "feesWaivedShvHkd": 11688.02,
+      "twrCagrPct": 7.54,
+      "twrMaxDrawdownPct": -24.57,
+      "switchCount": 14,
+      "cashGapDays": 14
+    },
+    {
+      "name": "Multi-Asset Dual Momentum (1D Gap)",
+      "gapDays": 1,
+      "totalInvestedHkd": 845000.0,
+      "finalNetValueHkd": 787747.83,
+      "netProfitHkd": -57252.17,
+      "netProfitPct": -6.78,
+      "totalFeesPaidHkd": 50548.57,
+      "feesWaivedShvHkd": 3191.02,
+      "twrCagrPct": -1.9,
+      "twrMaxDrawdownPct": -39.87,
+      "switchCount": 49,
+      "cashGapDays": 49
+    },
+    {
+      "name": "60/40 DIS Core Accumulation Proxy (0.79% FER)",
+      "gapDays": 0,
+      "totalInvestedHkd": 845000.0,
+      "finalNetValueHkd": 1115516.16,
+      "netProfitHkd": 270516.16,
+      "netProfitPct": 32.01,
+      "totalFeesPaidHkd": 64470.84,
+      "feesWaivedShvHkd": 0.0,
+      "twrCagrPct": 3.72,
+      "twrMaxDrawdownPct": -37.6,
+      "switchCount": 0,
+      "cashGapDays": 0
+    },
+    {
+      "name": "Buy & Hold SPY (Reference)",
+      "gapDays": 0,
+      "totalInvestedHkd": 845000.0,
+      "finalNetValueHkd": 1003581.16,
+      "netProfitHkd": 158581.16,
+      "netProfitPct": 18.77,
+      "totalFeesPaidHkd": 64815.55,
+      "feesWaivedShvHkd": 0.0,
+      "twrCagrPct": 2.29,
+      "twrMaxDrawdownPct": -61.1,
+      "switchCount": 0,
+      "cashGapDays": 0
+    }
+  ],
+  "gapSensitivity": [
+    {
+      "strategy": "200-Day MA Trend Following",
+      "gapDays": 0,
+      "finalNetValueHkd": 1484395.75,
+      "twrCagrPct": 7.46,
+      "twrMaxDrawdownPct": -24.7,
+      "totalFeesPaidHkd": 68107.52,
+      "feesWaivedShvHkd": 11678.17,
+      "switchCount": 14,
+      "cashGapDaysTotal": 0
+    },
+    {
+      "strategy": "200-Day MA Trend Following",
+      "gapDays": 1,
+      "finalNetValueHkd": 1494137.44,
+      "twrCagrPct": 7.54,
+      "twrMaxDrawdownPct": -24.57,
+      "totalFeesPaidHkd": 67977.57,
+      "feesWaivedShvHkd": 11688.02,
+      "switchCount": 14,
+      "cashGapDaysTotal": 14
+    },
+    {
+      "strategy": "200-Day MA Trend Following",
+      "gapDays": 2,
+      "finalNetValueHkd": 1461680.96,
+      "twrCagrPct": 7.24,
+      "twrMaxDrawdownPct": -25.17,
+      "totalFeesPaidHkd": 66551.53,
+      "feesWaivedShvHkd": 11467.98,
+      "switchCount": 14,
+      "cashGapDaysTotal": 28
+    },
+    {
+      "strategy": "Multi-Asset Dual Momentum",
+      "gapDays": 0,
+      "finalNetValueHkd": 897829.59,
+      "twrCagrPct": -0.27,
+      "twrMaxDrawdownPct": -36.02,
+      "totalFeesPaidHkd": 54714.68,
+      "feesWaivedShvHkd": 3345.58,
+      "switchCount": 49,
+      "cashGapDaysTotal": 0
+    },
+    {
+      "strategy": "Multi-Asset Dual Momentum",
+      "gapDays": 1,
+      "finalNetValueHkd": 787747.83,
+      "twrCagrPct": -1.9,
+      "twrMaxDrawdownPct": -39.87,
+      "totalFeesPaidHkd": 50548.57,
+      "feesWaivedShvHkd": 3191.02,
+      "switchCount": 49,
+      "cashGapDaysTotal": 49
+    },
+    {
+      "strategy": "Multi-Asset Dual Momentum",
+      "gapDays": 2,
+      "finalNetValueHkd": 751950.69,
+      "twrCagrPct": -2.5,
+      "twrMaxDrawdownPct": -42.36,
+      "totalFeesPaidHkd": 48361.31,
+      "feesWaivedShvHkd": 3112.87,
+      "switchCount": 49,
+      "cashGapDaysTotal": 98
+    }
+  ]
+}

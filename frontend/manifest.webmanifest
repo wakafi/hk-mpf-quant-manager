@@ -1,0 +1,18 @@
+{
+  "name": "香港強積金跨受託人量化管理系統 (HK MPF Quant Manager)",
+  "short_name": "MPF 量化管家",
+  "description": "本機優先香港強積金跨受託人投資組合透視、季度再平衡與突發市況應變量化決策引擎",
+  "lang": "zh-HK",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

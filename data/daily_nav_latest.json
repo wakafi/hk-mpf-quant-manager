@@ -1,0 +1,412 @@
+{
+  "updatedAtHkt": "2026-12-29T23:54:28.724377+08:00",
+  "totalUniverseFunds": 45,
+  "updatedFundsCount": 11,
+  "funds": [
+    {
+      "id": "aia_am_eq",
+      "trustee": "AIA",
+      "fundCode": "3G",
+      "fundName": "美洲基金",
+      "latestNav": 487.64,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "aia_na_eq",
+      "trustee": "AIA",
+      "fundCode": "N3",
+      "fundName": "北美股票基金",
+      "latestNav": 558.2,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "aia_hk_cn",
+      "trustee": "AIA",
+      "fundCode": "3F",
+      "fundName": "中港基金",
+      "latestNav": 165.59,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "aia_gc_eq",
+      "trustee": "AIA",
+      "fundCode": "D3",
+      "fundName": "大中華股票基金",
+      "latestNav": 343.05,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "aia_eurasia",
+      "trustee": "AIA",
+      "fundCode": "3E",
+      "fundName": "亞歐基金",
+      "latestNav": 261.58,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "aia_asia_eq",
+      "trustee": "AIA",
+      "fundCode": "L3",
+      "fundName": "亞洲股票基金",
+      "latestNav": 492.04,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "aia_eu_eq",
+      "trustee": "AIA",
+      "fundCode": "E3",
+      "fundName": "歐洲股票基金",
+      "latestNav": 414.6,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "aia_world",
+      "trustee": "AIA",
+      "fundCode": "83",
+      "fundName": "全球基金",
+      "latestNav": 290.59,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "aia_caf",
+      "trustee": "AIA",
+      "fundCode": "NF",
+      "fundName": "核心累積基金",
+      "latestNav": 1.8477,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "aia_glb_bond",
+      "trustee": "AIA",
+      "fundCode": "63",
+      "fundName": "環球債券基金",
+      "latestNav": 111.74,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "aia_cons",
+      "trustee": "AIA",
+      "fundCode": "R3",
+      "fundName": "強積金保守基金",
+      "latestNav": 127.64,
+      "navDate": "2026-12-24",
+      "updatedThisRun": true
+    },
+    {
+      "id": "hsbc_na_eq",
+      "trustee": "HSBC",
+      "fundCode": "HSBC-NA",
+      "fundName": "北美股票基金",
+      "latestNav": 38.62,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "hsbc_hsi",
+      "trustee": "HSBC",
+      "fundCode": "HSBC-HSI",
+      "fundName": "恒指基金",
+      "latestNav": 24.18,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "hsbc_hk_cn",
+      "trustee": "HSBC",
+      "fundCode": "HSBC-HKC",
+      "fundName": "中港股票基金",
+      "latestNav": 19.45,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "hsbc_apac_eq",
+      "trustee": "HSBC",
+      "fundCode": "HSBC-AP",
+      "fundName": "亞太股票基金",
+      "latestNav": 31.84,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "hsbc_eu_eq",
+      "trustee": "HSBC",
+      "fundCode": "HSBC-EU",
+      "fundName": "歐洲股票基金",
+      "latestNav": 22.76,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "hsbc_glb_eq",
+      "trustee": "HSBC",
+      "fundCode": "HSBC-GLB",
+      "fundName": "環球股票基金",
+      "latestNav": 28.94,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "hsbc_caf",
+      "trustee": "HSBC",
+      "fundCode": "HSBC-CAF",
+      "fundName": "核心累積基金",
+      "latestNav": 1.912,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "hsbc_glb_bond",
+      "trustee": "HSBC",
+      "fundCode": "HSBC-GB",
+      "fundName": "環球債券基金",
+      "latestNav": 13.42,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "hsbc_cons",
+      "trustee": "HSBC",
+      "fundCode": "HSBC-CON",
+      "fundName": "強積金保守基金",
+      "latestNav": 12.88,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "boci_na_idx",
+      "trustee": "BOCI-Prudential",
+      "fundCode": "BOCI-NA",
+      "fundName": "中銀保誠北美指數追蹤基金",
+      "latestNav": 29.4,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "boci_hk_eq",
+      "trustee": "BOCI-Prudential",
+      "fundCode": "BOCI-HK",
+      "fundName": "中銀保誠香港股票基金",
+      "latestNav": 33.15,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "boci_jp_eq",
+      "trustee": "BOCI-Prudential",
+      "fundCode": "BOCI-JP",
+      "fundName": "中銀保誠日本股票基金",
+      "latestNav": 21.58,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "boci_asia_eq",
+      "trustee": "BOCI-Prudential",
+      "fundCode": "BOCI-AS",
+      "fundName": "中銀保誠亞洲股票基金",
+      "latestNav": 27.9,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "boci_glb_eq",
+      "trustee": "BOCI-Prudential",
+      "fundCode": "BOCI-GLB",
+      "fundName": "中銀保誠環球股票基金",
+      "latestNav": 34.12,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "boci_caf",
+      "trustee": "BOCI-Prudential",
+      "fundCode": "BOCI-CAF",
+      "fundName": "中銀保誠核心累積基金",
+      "latestNav": 1.7985,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "boci_bond",
+      "trustee": "BOCI-Prudential",
+      "fundCode": "BOCI-BD",
+      "fundName": "中銀保誠債券基金",
+      "latestNav": 15.86,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "boci_cons",
+      "trustee": "BOCI-Prudential",
+      "fundCode": "BOCI-CON",
+      "fundName": "中銀保誠強積金保守基金",
+      "latestNav": 13.64,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "manu_na_eq",
+      "trustee": "Manulife",
+      "fundCode": "MANU-NA",
+      "fundName": "宏利MPF北美股票基金",
+      "latestNav": 58.92,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "manu_health",
+      "trustee": "Manulife",
+      "fundCode": "MANU-HC",
+      "fundName": "宏利MPF康健護理基金",
+      "latestNav": 46.8,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "manu_jp_eq",
+      "trustee": "Manulife",
+      "fundCode": "MANU-JP",
+      "fundName": "宏利MPF日本股票基金",
+      "latestNav": 26.45,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "manu_hk_eq",
+      "trustee": "Manulife",
+      "fundCode": "MANU-HK",
+      "fundName": "宏利MPF香港股票基金",
+      "latestNav": 37.18,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "manu_intl_eq",
+      "trustee": "Manulife",
+      "fundCode": "MANU-IE",
+      "fundName": "宏利MPF國際股票基金",
+      "latestNav": 42.1,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "manu_caf",
+      "trustee": "Manulife",
+      "fundCode": "MANU-CAF",
+      "fundName": "宏利MPF核心累積基金",
+      "latestNav": 1.945,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "manu_intl_bd",
+      "trustee": "Manulife",
+      "fundCode": "MANU-IB",
+      "fundName": "宏利MPF國際債券基金",
+      "latestNav": 14.15,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "sl_us_eq",
+      "trustee": "Sun Life",
+      "fundCode": "SL-US",
+      "fundName": "永明強積金美國股票基金",
+      "latestNav": 31.45,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "sl_hk_eq",
+      "trustee": "Sun Life",
+      "fundCode": "SL-HK",
+      "fundName": "永明強積金香港股票基金",
+      "latestNav": 28.72,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "sl_asia_eq",
+      "trustee": "Sun Life",
+      "fundCode": "SL-AS",
+      "fundName": "永明強積金亞洲股票基金",
+      "latestNav": 24.68,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "sl_glb_esg",
+      "trustee": "Sun Life",
+      "fundCode": "SL-LC",
+      "fundName": "永明強積金環球低碳指數基金",
+      "latestNav": 18.3,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "sl_caf",
+      "trustee": "Sun Life",
+      "fundCode": "SL-CAF",
+      "fundName": "永明強積金核心累積基金",
+      "latestNav": 1.896,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "sl_glb_bd",
+      "trustee": "Sun Life",
+      "fundCode": "SL-GB",
+      "fundName": "永明強積金環球債券基金",
+      "latestNav": 12.64,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "bct_us_eq",
+      "trustee": "BCT",
+      "fundCode": "BCT-US",
+      "fundName": "BCT美國股票基金",
+      "latestNav": 35.1,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "bct_hk_eq",
+      "trustee": "BCT",
+      "fundCode": "BCT-HK",
+      "fundName": "BCT香港股票基金",
+      "latestNav": 23.85,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "bct_world_eq",
+      "trustee": "BCT",
+      "fundCode": "BCT-WLD",
+      "fundName": "BCT世界股票基金",
+      "latestNav": 29.75,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    },
+    {
+      "id": "bct_caf",
+      "trustee": "BCT",
+      "fundCode": "BCT-CAF",
+      "fundName": "BCT核心累積基金",
+      "latestNav": 1.881,
+      "navDate": "2026-12-24",
+      "updatedThisRun": false
+    }
+  ]
+}

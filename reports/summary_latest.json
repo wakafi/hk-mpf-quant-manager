@@ -1,0 +1,972 @@
+{
+  "NF": {
+    "fid": "NF",
+    "name": "Core Accumulation Fund",
+    "name_chi": "友邦強積金優選計劃 - 核心累積基金",
+    "category": "Default Investment Strategy Funds",
+    "category_chi": "預設投資策略基金",
+    "fer_pct": 0.7928,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 1.8779,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 1.8463,
+    "latest_base_est_price": 1.837368694585353,
+    "latest_cal_est_price": 1.837368694585353,
+    "cum_actual_pct": -1.682730709835445,
+    "cum_base_est_pct": -2.1583314028780554,
+    "cum_cal_est_pct": -2.1583314028780554,
+    "base_mae_pct": 0.07703524648852458,
+    "base_max_abs_diff_pct": 0.2955829049816833,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.07703524648852456,
+    "cal_max_abs_diff_pct": 0.29558290498168294,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "EQ_JP": 0.0367,
+      "EQ_US_SPX": 0.3771,
+      "EQ_EUROPE_MIX": 0.105,
+      "EQ_ASIA_EXJP": 0.055,
+      "EQ_CA": 0.0297,
+      "BD_WGBI_HDG": 0.36,
+      "CASH_HKD": 0.0365
+    },
+    "latest_calibrated_weights": {
+      "EQ_JP": 0.0409,
+      "EQ_US_SPX": 0.3932,
+      "EQ_EUROPE_MIX": 0.0932,
+      "EQ_ASIA_EXJP": 0.0549,
+      "EQ_CA": 0.0018,
+      "BD_WGBI_HDG": 0.3209,
+      "CASH_HKD": 0.0951
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 1.844173249562993,
+        "est_pct": -0.11518986280707286
+      }
+    ]
+  },
+  "NA": {
+    "fid": "NA",
+    "name": "Age 65 Plus Fund",
+    "name_chi": "友邦強積金優選計劃 - 65歲後基金",
+    "category": "Default Investment Strategy Funds",
+    "category_chi": "預設投資策略基金",
+    "fer_pct": 0.79562,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 1.2291,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 1.2262,
+    "latest_base_est_price": 1.2110788646147643,
+    "latest_cal_est_price": 1.2110788646147643,
+    "cum_actual_pct": -0.235945000406812,
+    "cum_base_est_pct": -1.4662057916553395,
+    "cum_cal_est_pct": -1.4662057916553395,
+    "base_mae_pct": 0.0837017139848478,
+    "base_max_abs_diff_pct": 0.813045389358448,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.0837017139848478,
+    "cal_max_abs_diff_pct": 0.813045389358448,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "EQ_US_SPX": 0.1285,
+      "EQ_EUROPE_MIX": 0.042,
+      "EQ_JP": 0.015,
+      "EQ_ASIA_EXJP": 0.0197,
+      "BD_WGBI_HDG": 0.7527,
+      "CASH_HKD": 0.0421
+    },
+    "latest_calibrated_weights": {
+      "EQ_US_SPX": 0.1347,
+      "EQ_EUROPE_MIX": 0.0455,
+      "EQ_JP": 0.0206,
+      "EQ_ASIA_EXJP": 0.0134,
+      "BD_WGBI_HDG": 0.6691,
+      "CASH_HKD": 0.1167
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 1.2246018982494216,
+        "est_pct": -0.13032961593365525
+      }
+    ]
+  },
+  "3G": {
+    "fid": "3G",
+    "name": "American Fund",
+    "name_chi": "友邦強積金優選計劃 - 美洲基金",
+    "category": "Equity Funds - Index-Tracking Collective Investment Scheme Series",
+    "category_chi": "股票基金 - 緊貼指數集體投資計劃系列",
+    "fer_pct": 0.8277,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 498.14,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 486.64,
+    "latest_base_est_price": 486.605939719347,
+    "latest_cal_est_price": 486.605939719347,
+    "cum_actual_pct": -2.308587947163443,
+    "cum_base_est_pct": -2.315425438762786,
+    "cum_cal_est_pct": -2.315425438762786,
+    "base_mae_pct": 0.04624123810081776,
+    "base_max_abs_diff_pct": 0.17913768232640004,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.04624123810081776,
+    "cal_max_abs_diff_pct": 0.17913768232640004,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "EQ_US_SPX": 0.9925,
+      "EQ_CA": 0.0018,
+      "CASH_HKD": 0.0057
+    },
+    "latest_calibrated_weights": {
+      "EQ_US_SPX": 0.9807,
+      "EQ_CA": 0.0087,
+      "CASH_HKD": 0.0106
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 484.8831295020482,
+        "est_pct": -0.3610205691993678
+      }
+    ]
+  },
+  "3E": {
+    "fid": "3E",
+    "name": "Eurasia Fund",
+    "name_chi": "友邦強積金優選計劃 - 亞歐基金",
+    "category": "Equity Funds - Index-Tracking Collective Investment Scheme Series",
+    "category_chi": "股票基金 - 緊貼指數集體投資計劃系列",
+    "fer_pct": 0.91087,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 273.37,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 259.71,
+    "latest_base_est_price": 258.2713334073222,
+    "latest_cal_est_price": 257.6479113479462,
+    "cum_actual_pct": -4.9968906610089014,
+    "cum_base_est_pct": -5.523161500046758,
+    "cum_cal_est_pct": -5.751212149121631,
+    "base_mae_pct": 0.2578373082362512,
+    "base_max_abs_diff_pct": 0.5380132322182379,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.24398142252544758,
+    "cal_max_abs_diff_pct": 0.538013232218238,
+    "cal_breach_count": 0,
+    "was_adjusted": true,
+    "adjusted_dates_count": 20,
+    "first_adjusted_date": "2026-11-10",
+    "published_weights": {
+      "EQ_CN_HSCE": 0.083,
+      "EQ_EU_FR": 0.0532,
+      "EQ_EU_DE": 0.0542,
+      "EQ_IN": 0.0438,
+      "EQ_JP": 0.1844,
+      "EQ_KR": 0.0882,
+      "EQ_EU_CH": 0.0376,
+      "EQ_TW": 0.1187,
+      "EQ_EU_STOXX": 0.1,
+      "EQ_EU_UK": 0.0744,
+      "EQ_US_SPX": 0.0427,
+      "EQ_AU": 0.075,
+      "EQ_HK_HSI": 0.0357,
+      "CASH_HKD": 0.0091
+    },
+    "latest_calibrated_weights": {
+      "EQ_CN_HSCE": 0.0948,
+      "EQ_EU_FR": 0.073,
+      "EQ_EU_DE": 0.0816,
+      "EQ_IN": 0.0373,
+      "EQ_JP": 0.1961,
+      "EQ_KR": 0.083,
+      "EQ_EU_CH": 0.0496,
+      "EQ_TW": 0.0913,
+      "EQ_EU_STOXX": 0.1171,
+      "EQ_EU_UK": 0.0856,
+      "EQ_US_SPX": 0.0021,
+      "EQ_AU": 0.0725,
+      "EQ_HK_HSI": 0.0531,
+      "CASH_HKD": 0.0
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 261.2816764979938,
+        "est_pct": 0.6051659535611886
+      }
+    ]
+  },
+  "3F": {
+    "fid": "3F",
+    "name": "Hong Kong and China Fund",
+    "name_chi": "友邦強積金優選計劃 - 中港基金",
+    "category": "Equity Funds - Index-Tracking Collective Investment Scheme Series",
+    "category_chi": "股票基金 - 緊貼指數集體投資計劃系列",
+    "fer_pct": 0.85684,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 169.57,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 163.28,
+    "latest_base_est_price": 162.74227739665517,
+    "latest_cal_est_price": 162.74227739665517,
+    "cum_actual_pct": -3.709382555876628,
+    "cum_base_est_pct": -4.026492070144972,
+    "cum_cal_est_pct": -4.026492070144972,
+    "base_mae_pct": 0.10205461997549162,
+    "base_max_abs_diff_pct": 0.26389933728254006,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.10205461997549162,
+    "cal_max_abs_diff_pct": 0.26389933728254006,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "EQ_HK_HSI": 0.9963,
+      "CASH_HKD": 0.0037
+    },
+    "latest_calibrated_weights": {
+      "EQ_HK_HSI": 0.9811,
+      "CASH_HKD": 0.0189
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 164.0941174350393,
+        "est_pct": 0.49860205477662556
+      }
+    ]
+  },
+  "83": {
+    "fid": "83",
+    "name": "World Fund",
+    "name_chi": "友邦強積金優選計劃 - 全球基金",
+    "category": "Equity Funds - Index-Tracking Collective Investment Scheme Series",
+    "category_chi": "股票基金 - 緊貼指數集體投資計劃系列",
+    "fer_pct": 0.84391,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 299.19,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 289.6,
+    "latest_base_est_price": 288.89837195192337,
+    "latest_cal_est_price": 288.89837195192337,
+    "cum_actual_pct": -3.205321033456987,
+    "cum_base_est_pct": -3.439830224297813,
+    "cum_cal_est_pct": -3.439830224297813,
+    "base_mae_pct": 0.14800800076464504,
+    "base_max_abs_diff_pct": 0.41241343952141407,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.14800800076464501,
+    "cal_max_abs_diff_pct": 0.41241343952141407,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "EQ_JP": 0.0602,
+      "EQ_KR": 0.0307,
+      "EQ_TW": 0.0413,
+      "EQ_US_SPX": 0.6637,
+      "EQ_EUROPE_MIX": 0.135,
+      "EQ_CN_HSCE": 0.03,
+      "EQ_CA": 0.03,
+      "CASH_HKD": 0.0091
+    },
+    "latest_calibrated_weights": {
+      "EQ_JP": 0.0671,
+      "EQ_KR": 0.0383,
+      "EQ_TW": 0.0249,
+      "EQ_US_SPX": 0.6338,
+      "EQ_EUROPE_MIX": 0.156,
+      "EQ_CN_HSCE": 0.0488,
+      "EQ_CA": 0.0086,
+      "CASH_HKD": 0.0225
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 289.53345007478174,
+        "est_pct": -0.022979946553274015
+      }
+    ]
+  },
+  "3D": {
+    "fid": "3D",
+    "name": "Asian Bond Fund",
+    "name_chi": "友邦強積金優選計劃 - 亞洲債券基金",
+    "category": "Fixed Income Funds",
+    "category_chi": "固定入息基金",
+    "fer_pct": 0.77866,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 118.89,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 118.61,
+    "latest_base_est_price": 117.76295286595598,
+    "latest_cal_est_price": 117.762952865956,
+    "cum_actual_pct": -0.23551181764656093,
+    "cum_base_est_pct": -0.9479747111144965,
+    "cum_cal_est_pct": -0.9479747111144854,
+    "base_mae_pct": 0.11541877317563413,
+    "base_max_abs_diff_pct": 0.44966307628110075,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.11541877317563413,
+    "cal_max_abs_diff_pct": 0.44966307628110075,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "BD_ASIA_2821": 0.35,
+      "BD_US_IEF": 0.35,
+      "BD_US_LQD": 0.2904,
+      "CASH_HKD": 0.0096
+    },
+    "latest_calibrated_weights": {
+      "BD_ASIA_2821": 0.3309,
+      "BD_US_IEF": 0.2762,
+      "BD_US_LQD": 0.2128,
+      "CASH_HKD": 0.18
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 118.4451530059261,
+        "est_pct": -0.1389823742297494
+      }
+    ]
+  },
+  "63": {
+    "fid": "63",
+    "name": "Global Bond Fund",
+    "name_chi": "友邦強積金優選計劃 - 環球債券基金",
+    "category": "Fixed Income Funds",
+    "category_chi": "固定入息基金",
+    "fer_pct": 0.97699,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 113.04,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 111.66,
+    "latest_base_est_price": 109.84600384394278,
+    "latest_cal_est_price": 109.84600384394278,
+    "cum_actual_pct": -1.220806794055207,
+    "cum_base_est_pct": -2.825545077899172,
+    "cum_cal_est_pct": -2.825545077899172,
+    "base_mae_pct": 0.12473608688856046,
+    "base_max_abs_diff_pct": 0.9920933031949787,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.12473608688856046,
+    "cal_max_abs_diff_pct": 0.9920933031949787,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "BD_WGBI_35HDG": 0.9791,
+      "CASH_HKD": 0.0209
+    },
+    "latest_calibrated_weights": {
+      "BD_WGBI_35HDG": 0.8678,
+      "CASH_HKD": 0.1322
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 111.32872914798729,
+        "est_pct": -0.29667817661893486
+      }
+    ]
+  },
+  "R3": {
+    "fid": "R3",
+    "name": "MPF Conservative Fund",
+    "name_chi": "友邦強積金優選計劃 - 強積金保守基金",
+    "category": "Fixed Income Funds",
+    "category_chi": "固定入息基金",
+    "fer_pct": 0.77859,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 127.2,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 127.67,
+    "latest_base_est_price": 127.64722326899172,
+    "latest_cal_est_price": 127.64722326899172,
+    "cum_actual_pct": 0.3694968553459077,
+    "cum_base_est_pct": 0.35159062027652066,
+    "cum_cal_est_pct": 0.35159062027652066,
+    "base_mae_pct": 0.002782216440250813,
+    "base_max_abs_diff_pct": 0.005949068493150684,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.002782216440250813,
+    "cal_max_abs_diff_pct": 0.005949068493150684,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "CASH_HKD": 1.0
+    },
+    "latest_calibrated_weights": {
+      "CASH_HKD": 1.0
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 127.67759517574522,
+        "est_pct": 0.005949068493150684
+      }
+    ]
+  },
+  "3H": {
+    "fid": "3H",
+    "name": "China HK Dynamic Asset Allocation Fund",
+    "name_chi": "友邦強積金優選計劃 - 中港動態資產配置基金",
+    "category": "Dynamic Asset Allocation Funds",
+    "category_chi": "動態資產配置基金",
+    "fer_pct": 1.24313,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 113.46,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 111.24,
+    "latest_base_est_price": 110.61599680680025,
+    "latest_cal_est_price": 111.26605726410436,
+    "cum_actual_pct": -1.9566367001586427,
+    "cum_base_est_pct": -2.506613073505848,
+    "cum_cal_est_pct": -1.933670664459397,
+    "base_mae_pct": 0.19407827329688548,
+    "base_max_abs_diff_pct": 0.7156947307556686,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.1819030667347839,
+    "cal_max_abs_diff_pct": 0.7156947307556686,
+    "cal_breach_count": 0,
+    "was_adjusted": true,
+    "adjusted_dates_count": 8,
+    "first_adjusted_date": "2026-11-10",
+    "published_weights": {
+      "EQ_HK_HSI": 0.4129,
+      "EQ_CN_CSI300": 0.25,
+      "BD_HK_2819": 0.286,
+      "GOLD": 0.0,
+      "CASH_HKD": 0.0511
+    },
+    "latest_calibrated_weights": {
+      "EQ_HK_HSI": 0.3834,
+      "EQ_CN_CSI300": 0.308,
+      "BD_HK_2819": 0.1378,
+      "GOLD": 0.0,
+      "CASH_HKD": 0.1708
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 111.7110766794668,
+        "est_pct": 0.42347777729844616
+      }
+    ]
+  },
+  "93": {
+    "fid": "93",
+    "name": "Manager's Choice Fund",
+    "name_chi": "友邦強積金優選計劃 - 基金經理精選退休基金",
+    "category": "Dynamic Asset Allocation Funds",
+    "category_chi": "動態資產配置基金",
+    "fer_pct": 1.46013,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 247.8,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 239.29,
+    "latest_base_est_price": 238.97624405486525,
+    "latest_cal_est_price": 237.56183940122048,
+    "cum_actual_pct": -3.4342211460855587,
+    "cum_base_est_pct": -3.560837750256163,
+    "cum_cal_est_pct": -4.131622517667289,
+    "base_mae_pct": 0.22970108140127765,
+    "base_max_abs_diff_pct": 0.9399450445053171,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.2331546832321089,
+    "cal_max_abs_diff_pct": 0.9425313818670291,
+    "cal_breach_count": 0,
+    "was_adjusted": true,
+    "adjusted_dates_count": 19,
+    "first_adjusted_date": "2026-11-10",
+    "published_weights": {
+      "EQ_EU_STOXX": 0.0998,
+      "EQ_HK_HSI": 0.045,
+      "EQ_JP": 0.0678,
+      "EQ_US_SPX": 0.1416,
+      "EQ_ASIA_EXJP": 0.139,
+      "BD_WGBI_35HDG": 0.4569,
+      "CASH_HKD": 0.0499
+    },
+    "latest_calibrated_weights": {
+      "EQ_EU_STOXX": 0.0948,
+      "EQ_HK_HSI": 0.0828,
+      "EQ_JP": 0.1097,
+      "EQ_US_SPX": 0.1853,
+      "EQ_ASIA_EXJP": 0.125,
+      "BD_WGBI_35HDG": 0.4281,
+      "CASH_HKD": 0.0
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 239.5868409901282,
+        "est_pct": 0.12405072929424568
+      }
+    ]
+  },
+  "L3": {
+    "fid": "L3",
+    "name": "Asian Equity Fund",
+    "name_chi": "友邦強積金優選計劃 - 亞洲股票基金",
+    "category": "Equity Funds",
+    "category_chi": "股票基金",
+    "fer_pct": 1.69066,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 531.49,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 488.07,
+    "latest_base_est_price": 493.2488870014865,
+    "latest_cal_est_price": 494.4467937853348,
+    "cum_actual_pct": -8.169485785245257,
+    "cum_base_est_pct": -7.195076670965306,
+    "cum_cal_est_pct": -6.969690156854346,
+    "base_mae_pct": 0.1784315124715071,
+    "base_max_abs_diff_pct": 0.6853790582727768,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.17311056427823526,
+    "cal_max_abs_diff_pct": 0.6853790582727775,
+    "cal_breach_count": 0,
+    "was_adjusted": true,
+    "adjusted_dates_count": 2,
+    "first_adjusted_date": "2026-12-02",
+    "published_weights": {
+      "EQ_AU": 0.1375,
+      "EQ_CN_HSCE": 0.1382,
+      "EQ_CN_CSI300": 0.04,
+      "EQ_HK_HSI": 0.093,
+      "EQ_IN": 0.0973,
+      "EQ_KR": 0.2521,
+      "EQ_TW": 0.2252,
+      "CASH_HKD": 0.0167
+    },
+    "latest_calibrated_weights": {
+      "EQ_AU": 0.1257,
+      "EQ_CN_HSCE": 0.1274,
+      "EQ_CN_CSI300": 0.0315,
+      "EQ_HK_HSI": 0.0897,
+      "EQ_IN": 0.0974,
+      "EQ_KR": 0.2375,
+      "EQ_TW": 0.2205,
+      "CASH_HKD": 0.0704
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 494.2074715511749,
+        "est_pct": 1.25749821770952
+      }
+    ]
+  },
+  "E3": {
+    "fid": "E3",
+    "name": "European Equity Fund",
+    "name_chi": "友邦強積金優選計劃 - 歐洲股票基金",
+    "category": "Equity Funds",
+    "category_chi": "股票基金",
+    "fer_pct": 1.66658,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 420.61,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 416.45,
+    "latest_base_est_price": 411.2128552873922,
+    "latest_cal_est_price": 409.69893079044283,
+    "cum_actual_pct": -0.989039728014085,
+    "cum_base_est_pct": -2.234170541025615,
+    "cum_cal_est_pct": -2.594105991193074,
+    "base_mae_pct": 0.2113357723996084,
+    "base_max_abs_diff_pct": 0.7178941832586817,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.21728970714124135,
+    "cal_max_abs_diff_pct": 0.7178941832586818,
+    "cal_breach_count": 0,
+    "was_adjusted": true,
+    "adjusted_dates_count": 11,
+    "first_adjusted_date": "2026-11-26",
+    "published_weights": {
+      "EQ_EU_FR": 0.118,
+      "EQ_EU_DE": 0.1467,
+      "EQ_EU_STOXX": 0.3743,
+      "EQ_EU_CH": 0.0971,
+      "EQ_EU_UK": 0.2109,
+      "EQ_US_SPX": 0.038,
+      "CASH_HKD": 0.015
+    },
+    "latest_calibrated_weights": {
+      "EQ_EU_FR": 0.0836,
+      "EQ_EU_DE": 0.2043,
+      "EQ_EU_STOXX": 0.3972,
+      "EQ_EU_CH": 0.0097,
+      "EQ_EU_UK": 0.1746,
+      "EQ_US_SPX": 0.0532,
+      "CASH_HKD": 0.0774
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 415.10506621248174,
+        "est_pct": -0.32295204406729666
+      }
+    ]
+  },
+  "D3": {
+    "fid": "D3",
+    "name": "Greater China Equity Fund",
+    "name_chi": "友邦強積金優選計劃 - 大中華股票基金",
+    "category": "Equity Funds",
+    "category_chi": "股票基金",
+    "fer_pct": 1.674,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 379.74,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 339.34,
+    "latest_base_est_price": 347.32897511271017,
+    "latest_cal_est_price": 344.0514849307095,
+    "cum_actual_pct": -10.638858166113662,
+    "cum_base_est_pct": -8.535056851342981,
+    "cum_cal_est_pct": -9.398144801519603,
+    "base_mae_pct": 0.28067697859880986,
+    "base_max_abs_diff_pct": 0.609182040081949,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.22773180765103382,
+    "cal_max_abs_diff_pct": 0.6091820400819493,
+    "cal_breach_count": 0,
+    "was_adjusted": true,
+    "adjusted_dates_count": 11,
+    "first_adjusted_date": "2026-11-10",
+    "published_weights": {
+      "EQ_CN_HSCE": 0.2738,
+      "EQ_CN_CSI300": 0.2,
+      "EQ_HK_HSI": 0.1468,
+      "EQ_TW": 0.3765,
+      "CASH_HKD": 0.0029
+    },
+    "latest_calibrated_weights": {
+      "EQ_CN_HSCE": 0.2966,
+      "EQ_CN_CSI300": 0.2437,
+      "EQ_HK_HSI": 0.2153,
+      "EQ_TW": 0.3944,
+      "CASH_HKD": 0.0
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 344.06028897824,
+        "est_pct": 1.3910205039901111
+      }
+    ]
+  },
+  "N3": {
+    "fid": "N3",
+    "name": "North American Equity Fund",
+    "name_chi": "友邦強積金優選計劃 - 北美股票基金",
+    "category": "Equity Funds",
+    "category_chi": "股票基金",
+    "fer_pct": 1.66702,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 578.28,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 557.29,
+    "latest_base_est_price": 565.8396804758463,
+    "latest_cal_est_price": 565.8396804758463,
+    "cum_actual_pct": -3.6297295427820453,
+    "cum_base_est_pct": -2.1512622819661154,
+    "cum_cal_est_pct": -2.1512622819661154,
+    "base_mae_pct": 0.14438583602236765,
+    "base_max_abs_diff_pct": 0.5051158030076823,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.14438583602236763,
+    "cal_max_abs_diff_pct": 0.5051158030076823,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "EQ_US_SPX": 0.6273,
+      "EQ_US_IXIC": 0.14,
+      "EQ_US_XLV": 0.2088,
+      "CASH_HKD": 0.0239
+    },
+    "latest_calibrated_weights": {
+      "EQ_US_SPX": 0.6185,
+      "EQ_US_IXIC": 0.1325,
+      "EQ_US_XLV": 0.2243,
+      "CASH_HKD": 0.0247
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 555.7219633814999,
+        "est_pct": -0.28136815993469944
+      }
+    ]
+  },
+  "53": {
+    "fid": "53",
+    "name": "Green Fund",
+    "name_chi": "友邦強積金優選計劃 - 綠色退休基金",
+    "category": "Equity Funds",
+    "category_chi": "股票基金",
+    "fer_pct": 1.42489,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 413.29,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 395.99,
+    "latest_base_est_price": 402.3169547166315,
+    "latest_cal_est_price": 402.3169547166315,
+    "cum_actual_pct": -4.185922717704282,
+    "cum_base_est_pct": -2.6550473719104017,
+    "cum_cal_est_pct": -2.6550473719104017,
+    "base_mae_pct": 0.10329505512956554,
+    "base_max_abs_diff_pct": 0.3376978897010257,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.10329505512956552,
+    "cal_max_abs_diff_pct": 0.3376978897010257,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "EQ_CA": 0.0319,
+      "EQ_JP": 0.0625,
+      "EQ_US_SPX": 0.721,
+      "EQ_EUROPE_MIX": 0.1655,
+      "CASH_HKD": 0.0191
+    },
+    "latest_calibrated_weights": {
+      "EQ_CA": 0.056,
+      "EQ_JP": 0.0429,
+      "EQ_US_SPX": 0.7001,
+      "EQ_EUROPE_MIX": 0.1702,
+      "CASH_HKD": 0.0308
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 394.9890467886019,
+        "est_pct": -0.2527723456143056
+      }
+    ]
+  },
+  "W3": {
+    "fid": "W3",
+    "name": "Growth Portfolio",
+    "name_chi": "友邦強積金優選計劃 - 增長組合",
+    "category": "Lifestyle Funds",
+    "category_chi": "人生階段基金",
+    "fer_pct": 1.66986,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 408.42,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 392.93,
+    "latest_base_est_price": 390.21029620535717,
+    "latest_cal_est_price": 390.21029620535717,
+    "cum_actual_pct": -3.7926644140835464,
+    "cum_base_est_pct": -4.458572987278497,
+    "cum_cal_est_pct": -4.458572987278497,
+    "base_mae_pct": 0.11572625178069998,
+    "base_max_abs_diff_pct": 0.603202042334851,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.11572625178069995,
+    "cal_max_abs_diff_pct": 0.6032020423348508,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "EQ_EU_STOXX": 0.1755,
+      "EQ_HK_HSI": 0.2121,
+      "EQ_JP": 0.124,
+      "EQ_US_SPX": 0.1958,
+      "EQ_ASIA_EXJP": 0.2217,
+      "BD_WGBI_35HDG": 0.0458,
+      "CASH_HKD": 0.0251
+    },
+    "latest_calibrated_weights": {
+      "EQ_EU_STOXX": 0.1856,
+      "EQ_HK_HSI": 0.2438,
+      "EQ_JP": 0.0947,
+      "EQ_US_SPX": 0.2039,
+      "EQ_ASIA_EXJP": 0.1956,
+      "BD_WGBI_35HDG": 0.0339,
+      "CASH_HKD": 0.0426
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 394.58709411450013,
+        "est_pct": 0.4217275633064741
+      }
+    ]
+  },
+  "B3": {
+    "fid": "B3",
+    "name": "Balanced Portfolio",
+    "name_chi": "友邦強積金優選計劃 - 均衡組合",
+    "category": "Lifestyle Funds",
+    "category_chi": "人生階段基金",
+    "fer_pct": 1.67439,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 266.84,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 260.16,
+    "latest_base_est_price": 256.8300566171523,
+    "latest_cal_est_price": 256.83005661715237,
+    "cum_actual_pct": -2.5033728076749973,
+    "cum_base_est_pct": -3.751290429788512,
+    "cum_cal_est_pct": -3.7512904297884897,
+    "base_mae_pct": 0.09738842259361498,
+    "base_max_abs_diff_pct": 0.4252692412793293,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.09738842259361499,
+    "cal_max_abs_diff_pct": 0.4252692412793294,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "EQ_EU_STOXX": 0.0963,
+      "EQ_HK_HSI": 0.1137,
+      "EQ_JP": 0.067,
+      "EQ_US_SPX": 0.1138,
+      "EQ_ASIA_EXJP": 0.1385,
+      "BD_WGBI_35HDG": 0.4425,
+      "CASH_HKD": 0.0282
+    },
+    "latest_calibrated_weights": {
+      "EQ_EU_STOXX": 0.0984,
+      "EQ_HK_HSI": 0.137,
+      "EQ_JP": 0.0548,
+      "EQ_US_SPX": 0.1325,
+      "EQ_ASIA_EXJP": 0.1182,
+      "BD_WGBI_35HDG": 0.3861,
+      "CASH_HKD": 0.0729
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 260.477311644634,
+        "est_pct": 0.12196788308503687
+      }
+    ]
+  },
+  "V3": {
+    "fid": "V3",
+    "name": "Capital Stable Portfolio",
+    "name_chi": "友邦強積金優選計劃 - 穩定資本組合",
+    "category": "Lifestyle Funds",
+    "category_chi": "人生階段基金",
+    "fer_pct": 1.66719,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 216.57,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 211.72,
+    "latest_base_est_price": 209.33436507574785,
+    "latest_cal_est_price": 209.33436507574785,
+    "cum_actual_pct": -2.2394606824583274,
+    "cum_base_est_pct": -3.341014417625776,
+    "cum_cal_est_pct": -3.341014417625776,
+    "base_mae_pct": 0.10952928909074407,
+    "base_max_abs_diff_pct": 0.6480095708074866,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.10952928909074404,
+    "cal_max_abs_diff_pct": 0.6480095708074867,
+    "cal_breach_count": 0,
+    "was_adjusted": false,
+    "adjusted_dates_count": 0,
+    "first_adjusted_date": null,
+    "published_weights": {
+      "EQ_EU_STOXX": 0.062,
+      "EQ_HK_HSI": 0.0648,
+      "EQ_JP": 0.0404,
+      "EQ_US_SPX": 0.0671,
+      "EQ_ASIA_EXJP": 0.0755,
+      "BD_WGBI_35HDG": 0.6559,
+      "CASH_HKD": 0.0343
+    },
+    "latest_calibrated_weights": {
+      "EQ_EU_STOXX": 0.0801,
+      "EQ_HK_HSI": 0.0785,
+      "EQ_JP": 0.0372,
+      "EQ_US_SPX": 0.0787,
+      "EQ_ASIA_EXJP": 0.0691,
+      "BD_WGBI_35HDG": 0.5803,
+      "CASH_HKD": 0.0762
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 211.59579280989675,
+        "est_pct": -0.058665780324608466
+      }
+    ]
+  },
+  "3J": {
+    "fid": "3J",
+    "name": "Retirement Income Fund",
+    "name_chi": "友邦強積金優選計劃 - 退休收益基金",
+    "category": "Retirement Income Fund",
+    "category_chi": "退休收益基金",
+    "fer_pct": 0.95,
+    "anchor_date": "2026-10-30",
+    "anchor_price": 101.3,
+    "latest_date": "2026-12-28",
+    "latest_actual_price": 99.31,
+    "latest_base_est_price": 99.00192131224036,
+    "latest_cal_est_price": 99.46962677450828,
+    "cum_actual_pct": -1.9644619940769936,
+    "cum_base_est_pct": -2.268587056031235,
+    "cum_cal_est_pct": -1.8068837369118573,
+    "base_mae_pct": 0.17760494558102075,
+    "base_max_abs_diff_pct": 0.5296530037865331,
+    "base_breach_count": 0,
+    "cal_mae_pct": 0.1818577627772564,
+    "cal_max_abs_diff_pct": 0.5296530037865331,
+    "cal_breach_count": 0,
+    "was_adjusted": true,
+    "adjusted_dates_count": 1,
+    "first_adjusted_date": "2026-12-04",
+    "published_weights": {
+      "EQ_JP": 0.0762,
+      "EQ_US_VYM": 0.1915,
+      "EQ_EUROPE_MIX": 0.2142,
+      "EQ_ASIA_EXJP": 0.07,
+      "BD_WGBI_HDG": 0.3975,
+      "CASH_HKD": 0.0506
+    },
+    "latest_calibrated_weights": {
+      "EQ_JP": 0.0408,
+      "EQ_US_VYM": 0.1685,
+      "EQ_EUROPE_MIX": 0.2255,
+      "EQ_ASIA_EXJP": 0.0155,
+      "BD_WGBI_HDG": 0.3748,
+      "CASH_HKD": 0.1749
+    },
+    "forward_estimates": [
+      {
+        "date": "2026-12-29",
+        "est_price": 99.23218670141286,
+        "est_pct": -0.07835394077852223
+      }
+    ]
+  }
+}

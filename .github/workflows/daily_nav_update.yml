@@ -1,0 +1,45 @@
+name: Daily HK MPF NAV & Market Factors Update
+
+on:
+  schedule:
+    # Run Mon-Fri at 12:00 UTC (20:00 HKT, after HK MPF trustees publish latest daily NAVs)
+    - cron: "0 12 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-nav-and-factors:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install Python dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Run daily multi-trustee NAV scraper
+        run: python3 scripts/daily_nav_scraper.py
+
+      - name: Generate standardized 8-factor market momentum snapshot
+        run: python3 scripts/generate_market_factors.py
+
+      - name: Refresh 2-year scoring & monthly/quarterly rebalancing backtests
+        run: |
+          python3 scripts/backtest_scoring_engine.py
+          python3 scripts/backtest_quarterly_rebalance.py
+          python3 scripts/backtest_monthly_rebalance.py
+
+      - name: Commit updated NAV, market factors & 2Y backtest snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/mpf_universe.json frontend/data/mpf_universe.json data/daily_nav_latest.json data/market_factors_latest.json frontend/data/market_factors_latest.json data/scoring_backtest_2y.json frontend/data/scoring_backtest_2y.json reports/scoring_backtest_2y_report.md data/quarterly_rebalance_backtest_2y.json frontend/data/quarterly_rebalance_backtest_2y.json reports/quarterly_rebalance_backtest_2y_report.md data/monthly_rebalance_backtest_2y.json frontend/data/monthly_rebalance_backtest_2y.json reports/monthly_rebalance_backtest_2y_report.md
+          git diff --cached --quiet || git commit -m "chore(data): update daily HK MPF NAV, factors & 2Y backtest snapshots"
+          git push
