@@ -1,5 +1,5 @@
 {
-  "updatedAtHkt": "2026-12-29T23:54:28.724377+08:00",
+  "updatedAtHkt": "2027-01-01T03:22:41.832222+08:00",
   "totalUniverseFunds": 45,
   "updatedFundsCount": 11,
   "funds": [
@@ -8,8 +8,8 @@
       "trustee": "AIA",
       "fundCode": "3G",
       "fundName": "美洲基金",
-      "latestNav": 487.64,
-      "navDate": "2026-12-24",
+      "latestNav": 485.04,
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
@@ -17,8 +17,8 @@
       "trustee": "AIA",
       "fundCode": "N3",
       "fundName": "北美股票基金",
-      "latestNav": 558.2,
-      "navDate": "2026-12-24",
+      "latestNav": 556.32,
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
@@ -26,8 +26,8 @@
       "trustee": "AIA",
       "fundCode": "3F",
       "fundName": "中港基金",
-      "latestNav": 165.59,
-      "navDate": "2026-12-24",
+      "latestNav": 164.17,
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
@@ -35,8 +35,8 @@
       "trustee": "AIA",
       "fundCode": "D3",
       "fundName": "大中華股票基金",
-      "latestNav": 343.05,
-      "navDate": "2026-12-24",
+      "latestNav": 344.53,
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
@@ -45,7 +45,7 @@
       "fundCode": "3E",
       "fundName": "亞歐基金",
       "latestNav": 261.58,
-      "navDate": "2026-12-24",
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
@@ -53,8 +53,8 @@
       "trustee": "AIA",
       "fundCode": "L3",
       "fundName": "亞洲股票基金",
-      "latestNav": 492.04,
-      "navDate": "2026-12-24",
+      "latestNav": 494.08,
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
@@ -62,8 +62,8 @@
       "trustee": "AIA",
       "fundCode": "E3",
       "fundName": "歐洲股票基金",
-      "latestNav": 414.6,
-      "navDate": "2026-12-24",
+      "latestNav": 416.49,
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
@@ -71,8 +71,8 @@
       "trustee": "AIA",
       "fundCode": "83",
       "fundName": "全球基金",
-      "latestNav": 290.59,
-      "navDate": "2026-12-24",
+      "latestNav": 289.78,
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
@@ -80,8 +80,8 @@
       "trustee": "AIA",
       "fundCode": "NF",
       "fundName": "核心累積基金",
-      "latestNav": 1.8477,
-      "navDate": "2026-12-24",
+      "latestNav": 1.8451,
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
@@ -89,8 +89,8 @@
       "trustee": "AIA",
       "fundCode": "63",
       "fundName": "環球債券基金",
-      "latestNav": 111.74,
-      "navDate": "2026-12-24",
+      "latestNav": 111.5,
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
@@ -98,8 +98,8 @@
       "trustee": "AIA",
       "fundCode": "R3",
       "fundName": "強積金保守基金",
-      "latestNav": 127.64,
-      "navDate": "2026-12-24",
+      "latestNav": 127.68,
+      "navDate": "2026-12-29",
       "updatedThisRun": true
     },
     {
