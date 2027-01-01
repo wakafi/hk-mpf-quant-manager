@@ -1,10 +1,10 @@
 {
-  "generatedAtHkt": "2027-01-01T03:22:47.711744+08:00",
+  "generatedAtHkt": "2027-01-02T03:19:42.793782+08:00",
   "dataSource": "yfinance 3Y Total-Return ETFs (auto_adjust=True)",
   "frequency": "monthly",
   "windowStart": "2024-12-31",
-  "windowEnd": "2026-12-30",
-  "tradingDays": 514,
+  "windowEnd": "2026-12-31",
+  "tradingDays": 515,
   "monthsEvaluated": 24,
   "targetAllocationPct": {
     "US_EQ": 40.0,
@@ -20,12 +20,12 @@
   "modes": {
     "T+1": {
       "initialValueHkd": 650203.89,
-      "finalValueHkd": 792890.9,
-      "netGainHkd": 142687.01,
-      "cumReturnPct": 21.94,
-      "cagrPct": 10.45,
-      "annVolPct": 11.79,
-      "sharpeRatio": 0.59,
+      "finalValueHkd": 788970.73,
+      "netGainHkd": 138766.84,
+      "cumReturnPct": 21.34,
+      "cagrPct": 10.16,
+      "annVolPct": 11.78,
+      "sharpeRatio": 0.57,
       "maxDrawdownPct": -11.92,
       "meanL1DriftPct": 3.73,
       "endL1DriftPct": 2.87,
@@ -35,64 +35,64 @@
       "totalSwitchVolumeHkd": 201500.0,
       "annTurnoverPct": 13.3,
       "trackingErrorVsIdealPct": 0.26,
-      "excessVsNoRebalPct": 2.07,
+      "excessVsNoRebalPct": 1.93,
       "driftReductionPct": 89.7,
-      "vsQuarterlyT2Pct": -0.56
+      "vsQuarterlyT2Pct": -0.53
     },
     "T+2": {
       "initialValueHkd": 650203.89,
-      "finalValueHkd": 791835.41,
-      "netGainHkd": 141631.52,
-      "cumReturnPct": 21.78,
-      "cagrPct": 10.38,
-      "annVolPct": 11.79,
-      "sharpeRatio": 0.58,
+      "finalValueHkd": 787922.5,
+      "netGainHkd": 137718.61,
+      "cumReturnPct": 21.18,
+      "cagrPct": 10.09,
+      "annVolPct": 11.78,
+      "sharpeRatio": 0.56,
       "maxDrawdownPct": -11.91,
       "meanL1DriftPct": 3.87,
-      "endL1DriftPct": 2.29,
+      "endL1DriftPct": 2.21,
       "withinBandDaysPct": 99.6,
       "avgWeightedFerPct": 1.0,
       "totalSwitches": 24,
       "totalSwitchVolumeHkd": 203000.0,
-      "annTurnoverPct": 13.5,
+      "annTurnoverPct": 13.4,
       "trackingErrorVsIdealPct": 0.28,
-      "excessVsNoRebalPct": 1.91,
+      "excessVsNoRebalPct": 1.77,
       "driftReductionPct": 89.3,
-      "vsQuarterlyT2Pct": -0.72
+      "vsQuarterlyT2Pct": -0.69
     }
   },
   "benchmarks": {
     "quarterlyT2": {
       "initialValueHkd": 650203.89,
-      "finalValueHkd": 796468.68,
-      "netGainHkd": 146264.79,
-      "cumReturnPct": 22.5,
-      "cagrPct": 10.7,
+      "finalValueHkd": 792430.55,
+      "netGainHkd": 142226.66,
+      "cumReturnPct": 21.87,
+      "cagrPct": 10.4,
       "annVolPct": 11.95,
-      "sharpeRatio": 0.6,
+      "sharpeRatio": 0.58,
       "maxDrawdownPct": -12.07,
-      "meanL1DriftPct": 5.53,
-      "endL1DriftPct": 4.82,
+      "meanL1DriftPct": 5.52,
+      "endL1DriftPct": 4.47,
       "withinBandDaysPct": 99.6,
       "avgWeightedFerPct": 1.0,
       "totalSwitches": 18,
       "totalSwitchVolumeHkd": 199000.0,
       "annTurnoverPct": 13.1,
       "trackingErrorVsIdealPct": 0.45,
-      "excessVsNoRebalPct": 2.63,
+      "excessVsNoRebalPct": 2.46,
       "driftReductionPct": 84.7
     },
     "noRebalance": {
       "initialValueHkd": 650203.89,
-      "finalValueHkd": 779405.31,
-      "netGainHkd": 129201.42,
-      "cumReturnPct": 19.87,
-      "cagrPct": 9.51,
+      "finalValueHkd": 776379.19,
+      "netGainHkd": 126175.3,
+      "cumReturnPct": 19.41,
+      "cagrPct": 9.28,
       "annVolPct": 11.21,
-      "sharpeRatio": 0.54,
+      "sharpeRatio": 0.52,
       "maxDrawdownPct": -11.54,
-      "meanL1DriftPct": 36.05,
-      "endL1DriftPct": 31.91,
+      "meanL1DriftPct": 36.04,
+      "endL1DriftPct": 32.28,
       "withinBandDaysPct": 0.0,
       "avgWeightedFerPct": 0.96,
       "totalSwitches": 0,
@@ -104,12 +104,12 @@
     },
     "idealTarget": {
       "initialValueHkd": 650203.89,
-      "finalValueHkd": 795369.75,
-      "netGainHkd": 145165.86,
-      "cumReturnPct": 22.33,
-      "cagrPct": 10.62,
-      "annVolPct": 11.71,
-      "sharpeRatio": 0.61,
+      "finalValueHkd": 791447.82,
+      "netGainHkd": 141243.93,
+      "cumReturnPct": 21.72,
+      "cagrPct": 10.34,
+      "annVolPct": 11.7,
+      "sharpeRatio": 0.58,
       "maxDrawdownPct": -11.95,
       "meanL1DriftPct": 1.8,
       "avgWeightedFerPct": 0.85
@@ -243,7 +243,7 @@
       "2026-12-10",
       "2026-12-17",
       "2026-12-24",
-      "2026-12-30"
+      "2026-12-31"
     ],
     "rebalT1Index": [
       100.0,
@@ -371,7 +371,7 @@
       119.55,
       120.56,
       122.84,
-      121.94
+      121.34
     ],
     "rebalT2Index": [
       100.0,
@@ -499,7 +499,7 @@
       119.38,
       120.4,
       122.68,
-      121.78
+      121.18
     ],
     "quarterlyT2Index": [
       100.0,
@@ -627,7 +627,7 @@
       120.06,
       121.08,
       123.4,
-      122.5
+      121.87
     ],
     "noRebalIndex": [
       100.0,
@@ -755,7 +755,7 @@
       117.8,
       118.29,
       120.61,
-      119.87
+      119.41
     ],
     "idealTargetIndex": [
       100.0,
@@ -883,7 +883,7 @@
       119.89,
       120.92,
       123.21,
-      122.33
+      121.72
     ],
     "rebalT2DriftPct": [
       34.21,
@@ -1011,7 +1011,7 @@
       3.18,
       2.75,
       2.49,
-      2.29
+      2.21
     ],
     "quarterlyT2DriftPct": [
       34.21,
@@ -1139,7 +1139,7 @@
       4.59,
       4.87,
       5.23,
-      4.82
+      4.47
     ],
     "noRebalDriftPct": [
       34.21,
@@ -1267,7 +1267,7 @@
       32.95,
       31.83,
       31.5,
-      31.91
+      32.28
     ]
   },
   "monthlyRecords": [
@@ -1306,7 +1306,7 @@
       "switchVolumeT2Hkd": 8500.0,
       "switchesT1": 1,
       "nextMoRetT2Pct": 1.92,
-      "nextMoRetT1Pct": 1.93,
+      "nextMoRetT1Pct": 1.92,
       "nextMoRetQuarterlyT2Pct": 2.06,
       "nextMoRetNoRebalPct": 3.31,
       "nextMoRetIdealPct": 1.93,
@@ -1780,7 +1780,7 @@
     {
       "monthLabel": "2026-11",
       "reviewDate": "2026-11-30",
-      "periodEndDate": "2026-12-30",
+      "periodEndDate": "2026-12-31",
       "t1ExecDate": "2026-12-01",
       "t2ExecDate": "2026-12-02",
       "preL1DriftT2Pct": 3.08,
@@ -1789,13 +1789,13 @@
       "switchesT2": 1,
       "switchVolumeT2Hkd": 3500.0,
       "switchesT1": 1,
-      "nextMoRetT2Pct": -0.65,
-      "nextMoRetT1Pct": -0.65,
-      "nextMoRetQuarterlyT2Pct": -0.62,
-      "nextMoRetNoRebalPct": -0.72,
-      "nextMoRetIdealPct": -0.63,
-      "rebalVsNoRebalT2Pct": 0.07,
-      "rebalVsNoRebalT1Pct": 0.08,
+      "nextMoRetT2Pct": -1.14,
+      "nextMoRetT1Pct": -1.14,
+      "nextMoRetQuarterlyT2Pct": -1.13,
+      "nextMoRetNoRebalPct": -1.11,
+      "nextMoRetIdealPct": -1.12,
+      "rebalVsNoRebalT2Pct": -0.03,
+      "rebalVsNoRebalT1Pct": -0.03,
       "trackingDiffVsIdealT2Pct": -0.02,
       "trackingDiffVsIdealT1Pct": -0.02
     }
